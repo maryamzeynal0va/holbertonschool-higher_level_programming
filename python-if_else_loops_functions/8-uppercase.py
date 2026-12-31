@@ -6,4 +6,4 @@ def uppercase(str):
             result += "{:c}".format(ord(c) - 32)
         else:
             result += c
-    print(result))
+    print(result)
